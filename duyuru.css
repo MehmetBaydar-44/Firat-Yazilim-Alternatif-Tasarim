@@ -1,0 +1,98 @@
+/* Tüm kutuları yan yana dizecek ana Grid kapsayıcısı */
+.Duyuru-kapsayici {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Ekran küçülürse otomatik alt alta geçer */
+  gap: 20px; 
+  max-width: 1200px;
+  margin: 0 auto; 
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Ortak Kutu Ayarları */
+.Duyuru-kutusu {
+  border: 1px solid #e0e0e0;
+  border-radius: 0px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column; /* İçeriği dikeyde hizalamak için */
+  overflow: hidden;
+}
+
+
+.Duyuru-baslik {
+  background-color: #922237; 
+  color: #ffffff;
+  padding: 12px 15px;
+  border-bottom: 2px solid #6b1828;
+}
+
+.Duyuru-baslik h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+
+.Duyuru-listesi {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1; /* Kutuların boyu eşitse içerik alanı esnesin */
+}
+
+
+.Duyuru-elemani {
+  padding: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.Duyuru-elemani:last-child {
+  border-bottom: none;
+}
+
+.Duyuru-elemani:hover {
+  background-color: #fcfcfc;
+}
+
+/* Metin ve Linkler */
+.Duyuru-elemani a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.Duyuru-elemani a:hover {
+  color: #922237; 
+}
+
+/* Tarih Formatı */
+.Duyuru-tarih {
+  font-size: 11px;
+  color: #888888;
+}
+
+/* En Alt Tıklama Alanı */
+.Duyuru-footer {
+  text-align: right;
+  padding: 10px 15px;
+  background-color: #f9f9f9;
+  border-top: 1px solid #e0e0e0;
+  margin-top: auto; /* Footer'ı her zaman en alta iter */
+}
+
+.Duyuru-footer a {
+  text-decoration: none;
+  font-size: 12px;
+  color: #922237;
+  font-weight: bold;
+}
+
+.Duyuru-footer a:hover {
+  text-decoration: underline;
+}

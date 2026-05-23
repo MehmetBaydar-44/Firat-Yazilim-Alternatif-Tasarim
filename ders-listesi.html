@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Üniversitesi | Ders Listesi ve Müfredat</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="hakkimizda.css"> 
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <div class="sayfa-kapsayici">
+    <div class="sayfa-baslik">
+      <h1>Ders Listesi ve Müfredat Dokümanları</h1>
+    </div>
+    
+    <div class="sayfa-icerik">
+      <div class="icerik-bolumu">
+        <p>Aşağıdaki listeden giriş yılınıza ve geçerli müfredatınıza uygun olan ders planlarını PDF formatında bilgisayarınıza indirebilirsiniz.</p>
+        
+        <table class="dokuman-tablosu">
+          <thead>
+            <tr>
+              <th style="width: 70%;">Doküman İsmi</th>
+              <th style="width: 30%; text-align: center;">İşlem</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Yazılım Mühendisliği 2025 Müfredatı</td>
+              <td style="text-align: center;">
+                <a href="Yazılım Mühendisliği 2025.pdf" target="_blank" class="indir-butonu">PDF İndir</a>
+              </td>
+            </tr>
+            <tr>
+              <td>2021 Müfredat Güncellemesi</td>
+              <td style="text-align: center;">
+                <a href="2021-MÜFREDAT-GÜNCELLEME.pdf" target="_blank" class="indir-butonu">PDF İndir</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Eski Müfredat Ders Listesi</td>
+              <td style="text-align: center;">
+                <a href="Eski Müfredat.pdf" target="_blank" class="indir-butonu">PDF İndir</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="footer"></div>
+
+  <script>
+    // Tüm Header'ı (Top-bar + Navbar) yükle
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      })
+      .catch(error => console.error('Header yüklenirken hata oluştu:', error));
+
+    // Footer'ı yükle
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      })
+      .catch(error => console.error('Footer yüklenirken hata oluştu:', error));
+  </script>
+
+</body>
+</html>

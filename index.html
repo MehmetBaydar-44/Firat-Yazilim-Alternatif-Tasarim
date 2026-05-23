@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Üniversitesi | Yazılım Mühendisliği</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="duyuru.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+  <section>
+
+    <!--Duyurular-->
+
+    <div class="Duyuru-kapsayici">
+      
+      <div class="Duyuru-kutusu">
+        <div class="Duyuru-baslik">
+          <h2>Duyurular</h2>
+        </div>
+        <ul class="Duyuru-listesi">
+          <li class="Duyuru-elemani">
+            <a href="#">2025 - 2026 Bahar Dönemi Bitirme Projesi I / II Danışman Öğrenci ...</a>
+            <div class="Duyuru-tarih"> 4 Mar 2026 ,12:18</div>
+          </li>
+          <li class="Duyuru-elemani">
+            <a href="#">2018 Müfredatı Bitirme Projesi Yeniden Danışman Tercihi</a>
+            <div class="Duyuru-tarih"> 24 Şub 2026 ,13:17</div>
+          </li>
+          <li class="Duyuru-elemani">
+            <a href="#">Staj Defteri Teslim Duyurusu</a>
+            <div class="Duyuru-tarih"> 17 Şub 2026 ,10:45</div>
+          </li>
+        </ul>
+        <div class="Duyuru-footer">
+          <a href="#">Tüm duyuruları görmek için tıklayınız...</a>
+        </div>
+      </div>
+
+      <!--Birimden Haberler-->
+
+      <div class="Duyuru-kutusu">
+        <div class="Duyuru-baslik">
+          <h2>Birimden Haberler</h2>
+        </div>
+        <ul class="Duyuru-listesi">
+          <li class="Duyuru-elemani">
+            <a href="#">Bölümümüzün TÜBİTAK 1002-A Başarısı</a>
+            <div class="Duyuru-tarih">31 Eki 2025 ,10:01</div>
+          </li>
+          <li class="Duyuru-elemani">
+            <a href="#">TÜBİTAK 1505 Başarısı</a>
+            <div class="Duyuru-tarih">01 Eki 2025 ,15:13</div>
+          </li>
+          <li class="Duyuru-elemani">
+            <a href="#">Bölümümüzden 5 Akademisyen “Dünyanın En Etkili Bilim İnsanları” Listesinde</a>
+            <div class="Duyuru-tarih">23 Eyl 2025 ,09:32</div>
+          </li>
+        </ul>
+        <div class="Duyuru-footer">
+          <a href="#">Tümünü Göster</a>
+        </div>
+      </div>
+
+      <!--Üniversiteden Haberler-->
+
+      <div class="Duyuru-kutusu">
+        <div class="Duyuru-baslik">
+          <h2>Üniversiteden Haberler</h2>
+        </div>
+        <ul class="Duyuru-listesi">
+          <li class="Duyuru-elemani">
+            <a href="#">Rektörümüz Prof. Dr. Fahrettin GÖKTAŞ'ın Yeni Yıl Mesajı</a>
+            <div class="Duyuru-tarih">31 Ara 2025</div>
+          </li>
+          <li class="Duyuru-elemani">
+            <a href="#">Üniversitemiz ile TÜGVA Arasında “İhtisaslaşma Protokolü” İmzalandı</a>
+            <div class="Duyuru-tarih">15 Kas 2025</div>
+          </li>
+          <li class="Duyuru-elemani">
+            <a href="#">Üniversitemizde TÜBİTAK 2209-A Projesi Bilgilendirme Toplantısı Yapıldı</a>
+            <div class="Duyuru-tarih">10 Kas 2025</div>
+          </li>
+        </ul>
+        <div class="Duyuru-footer">
+          <a href="#">Tümünü Göster</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+<div id="footer"></div>
+
+  <script>
+    // Tüm Header'ı (Top-bar + Navbar) yükle
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      })
+      .catch(error => console.error('Header yüklenirken hata oluştu:', error));
+
+    // Footer'ı yükle
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      })
+      .catch(error => console.error('Footer yüklenirken hata oluştu:', error));
+  </script>
+
+</body>
+</html>

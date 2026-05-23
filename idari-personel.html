@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Üniversitesi | İdari Personel</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="personel.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+  <div class="sayfa-baslik">
+    <h1>İdari Personel</h1>
+  </div>
+  
+  <div class="akademik-kapsayici">
+    
+    <div class="akademik-kart">
+      <div class="profil-foto">SA</div> 
+      <div class="akademik-isim">Serhad ADSIZ</div>
+      <div class="akademik-iletisim">
+        <strong>E-posta:</strong> <a href="mailto:serhadadsiz@firat.edu.tr">serhadadsiz@firat.edu.tr</a>
+      </div>
+      <div class="akademik-iletisim">
+        <strong>Telefon:</strong> 0 424 607 (5601) - Dâhili
+      </div>
+    </div>
+
+    <div class="akademik-kart">
+      <div class="profil-foto">AÇ</div>
+      <div class="akademik-isim">Abdullah ÇAĞAŞAR</div>
+      <div class="akademik-iletisim">
+        <strong>E-posta:</strong> <a href="mailto:acagasar@firat.edu.tr">acagasar@firat.edu.tr</a>
+      </div>
+      <div class="akademik-iletisim">
+        <strong>Telefon:</strong> 0 424 607 (5602) - Dâhili
+      </div>
+    </div>
+
+  </div>
+
+<div id="footer"></div>
+
+  <script>
+    // Tüm Header'ı (Top-bar + Navbar) yükle
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      })
+      .catch(error => console.error('Header yüklenirken hata oluştu:', error));
+
+    // Footer'ı yükle
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      })
+      .catch(error => console.error('Footer yüklenirken hata oluştu:', error));
+  </script>
+</body>
+</html>

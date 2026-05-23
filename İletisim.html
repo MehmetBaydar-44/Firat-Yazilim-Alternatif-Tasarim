@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Üniversitesi Yazılım Mühendisliği - İletişim</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="iletisim.css">
+</head>
+<body>
+
+<div id="header"></div>
+
+<div class="sayfa-kapsayici iletisim-sayfasi">
+  <div class="sayfa-baslik">
+    <h1>İletişim</h1>
+  </div>
+  
+  <div class="iletisim-grid">
+    <div class="iletisim-bilgileri">
+      <h3>Adres ve İletişim</h3>
+      <p><strong>Adres:</strong> Fırat Üniversitesi, Mühendislik Fakültesi, Yazılım Mühendisliği Bölümü<br>23119 Merkez / Elazığ</p>
+      <p><strong>Telefon:</strong> +90 (424) 237 00 00 - 56 02</p>
+      <p><strong>E-Posta:</strong> yazilimmuh@firat.edu.tr</p>
+    </div>
+
+    <div class="iletisim-formu-alani">
+      <h3>Bize Ulaşın</h3>
+      <form class="iletisim-formu">
+        <div class="form-elemani">
+          <label for="isim">Adınız Soyadınız:</label>
+          <input type="text" id="isim" name="isim" required>
+        </div>
+        <div class="form-elemani">
+          <label for="eposta">E-Posta Adresiniz:</label>
+          <input type="email" id="eposta" name="eposta" required>
+        </div>
+        <div class="form-elemani">
+          <label for="mesaj">Mesajınız:</label>
+          <textarea id="mesaj" name="mesaj" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="gonder-butonu">Gönder</button>
+      </form>
+    </div>
+  </div>
+</div>
+<div id="footer"></div>
+
+  <script>
+    // Tüm Header'ı (Top-bar + Navbar) yükle
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      })
+      .catch(error => console.error('Header yüklenirken hata oluştu:', error));
+
+    // Footer'ı yükle
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      })
+      .catch(error => console.error('Footer yüklenirken hata oluştu:', error));
+  </script>
+
+</body>
+</html>

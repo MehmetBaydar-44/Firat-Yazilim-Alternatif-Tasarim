@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Üniversitesi | Hakkımızda</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="hakkimizda.css">
+
+</head>
+<body>
+  <div id="header"></div>
+
+
+<section>
+
+<div class="sayfa-kapsayici">
+  <div class="sayfa-baslik">
+    <h1>Bölüm Hakkında</h1>
+  </div>
+  
+  <div class="sayfa-icerik">
+    <div class="icerik-bolumu">
+      <h3>Yazılım Mühendisliği Bölümü</h3>
+      <p>Fırat Üniversitesi Yazılım Mühendisliği bölümü, modern çağın gereksinimlerine uygun, teorik bilgi ve pratik becerilerle donatılmış yetkin mühendisler yetiştirmeyi amaçlamaktadır. Öğrencilerimiz, güncel teknolojiler ve yazılım geliştirme süreçleri konusunda kapsamlı bir eğitim alırlar.</p>
+    </div>
+
+    <div class="icerik-bolumu">
+      <h3>Misyonumuz</h3>
+      <p>Çağdaş eğitim öğretim yöntemleriyle; güncel bilgi ve teknoloji üreten, uygulama becerileri yüksek, 
+        toplumun ve sanayinin ihtiyaçlarını yazılım yaşam süreçleri ile mühendislik yaklaşımlarını kullanarak etkili çözümler üretebilecek, 
+        toplumsal değerlere saygılı, gelişmeye açık, takım ruhunu benimsemiş, 
+        evrensel yetkinliğe sahip nitelikli bireyler yetiştirmek.</p>
+    </div>
+
+    <div class="icerik-bolumu">
+      <h3>Vizyonumuz</h3>
+      <p>Güçlü eğitim-öğretim, uygulama ve araştırma yetenekleriyle birlikte ileri seviye teknolojik donatılara sahip, 
+        yetkin yazılım mühendisleri yetiştiren, bilimsel araştırmalarıyla yazılım disiplinine yeni ufuklar açan, 
+        ülkemizin ve dünyanın önde gelen yazılım mühendisliği bölümlerinden biri olmak.</p>
+    </div>
+  </div>
+</div>
+</section>
+<div id="footer"></div>
+
+  <script>
+    // Tüm Header'ı (Top-bar + Navbar) yükle
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      })
+      .catch(error => console.error('Header yüklenirken hata oluştu:', error));
+
+    // Footer'ı yükle
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      })
+      .catch(error => console.error('Footer yüklenirken hata oluştu:', error));
+  </script>
+
+</body>
+</html>

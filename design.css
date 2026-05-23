@@ -1,0 +1,287 @@
+body {
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ana menü */
+.navbar {
+    background-color: #922237; 
+}
+
+.main-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+
+
+.main-menu  li  a {
+    display: block;
+    padding: 16px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.main-menu > li:hover > a {
+    background-color: #5c0a0a; 
+}
+
+/* Açılan Menü */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 200px;
+    list-style: none;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 12px 16px;
+    color: #575656;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.dropdown-menu li a:hover {
+    background-color: #f1f1f1;
+    
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+/* Üst menünün üzerindekileri ortalamak için */
+.container {
+    max-width: 1200px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0  15px;
+    margin-left: 130px;
+}
+
+.top-bar {
+    background-color: #f7f5f5;
+    font-size: 13px;
+}
+
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Dil Seçici */
+.language-selector {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.lang-btn {
+    text-decoration: none;
+    color: #666;
+    padding: 0 5px;
+}
+
+.lang-btn.active {
+    color: #922237;
+}
+
+.separator {
+    color: #ccc;
+}
+
+/* Arama Menüsü */
+.search-dropdown {
+    position: relative;
+    display: block;
+}
+
+.search-icon-btn {
+    display: block;
+    background-color: #922237;
+    color: #ffffff;
+    padding: 6px 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+
+/* Arama Kutusu*/
+.search-content {
+    display: none; 
+    position: absolute;
+    background-color: #ffffff;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.search-content input {
+    padding: 6px 10px;
+    width: 160px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.search-content button {
+    background-color: #922237;
+    color: white;
+    padding: 7px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-left: 5px;
+    
+}
+
+.search-content button:hover {
+    background-color: #5c0a0a;
+}
+
+.custom-search-icon {
+    width: 20px; 
+    height: 20px; 
+    margin-right: 5px; 
+}
+
+#search-toggle:checked ~ .search-content {
+    display: flex;
+    align-items: center;
+}
+
+/* Hızlı Erişim Menüsü*/
+.quick-access-dropdown {
+    position: relative;
+    display: block;
+}
+
+.toggle-checkbox {
+    display: none;
+}
+
+.quick-access-btn {
+    display: block;
+    background-color: #ffffff;
+    color: rgb(132, 132, 132);
+    padding: 6px 15px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quick-access-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 220px;
+    margin-top: 5px;
+    border-radius: 4px;
+    list-style: none;
+}
+
+.quick-access-content li a {
+    color: #333 ;
+    padding: 10px 15px;
+    display: block;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.quick-access-content li a:hover {
+    background-color: #dfe0e2;
+}
+
+.toggle-checkbox:checked ~ .quick-access-content {
+    display: block;
+}
+
+.heading { 
+    font-size: 35px; 
+    margin-left: 80px;
+    text-align: center;
+    font-weight: 400;
+}
+
+/* ==========================================================================
+   Footer (Alt Bilgi) Tasarımı 
+   ========================================================================== */
+
+.site-footer {
+    background-color: #2c2c2c !important; /* Koyu gri arkaplan kesin uygulansın */
+    color: #dddddd !important;
+    font-family: Arial, sans-serif;
+    padding: 40px 0 20px 0;
+    margin-top: 60px; /* Üstteki içeriklerden ferah bir mesafe */
+    border-top: 4px solid #922237 !important; /* Kurumsal bordo şerit */
+    
+    /* Etraftaki beyaz çerçeveyi ve gölgeleri sıfırlayan kritik satırlar: */
+    border-left: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    width: 100% !important;
+}
+
+.footer-kapsayici {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 30px 20px;
+    border-bottom: 1px solid #3d3d3d;
+}
+
+.footer-blok h3 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 18px;
+    border-left: 3px solid #922237;
+    padding-left: 10px;
+    font-weight: bold;
+}
+
+.footer-blok p, 
+.footer-blok ul {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-blok ul li {
+    margin-bottom: 8px;
+}
+
+.footer-blok ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-blok ul li a:hover {
+    color: #922237;
+    text-decoration: underline;
+}
+
+.footer-alt {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 12px;
+    color: #aaaaaa;
+}

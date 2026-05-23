@@ -1,0 +1,98 @@
+.sayfa-kapsayici {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Sayfa Başlığı */
+.sayfa-baslik {
+  border-bottom: 2px solid #922237;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.sayfa-baslik h1 {
+  color: #922237;
+  margin: 0;
+  font-size: 24px;
+}
+
+/* Hakkımızda Sayfası İçerik Blokları */
+.icerik-bolumu {
+  margin-bottom: 25px;
+}
+
+.icerik-bolumu h3 {
+  color: #333333;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.icerik-bolumu p {
+  color: #555555;
+  line-height: 1.6;
+  font-size: 14px;
+  margin: 0;
+}
+/* Lisans css için list yapısı*/
+.icerik-bolumu ul {
+  color: #555555;
+  line-height: 1.6;
+  font-size: 14px;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.icerik-bolumu ul li {
+  margin-bottom: 8px;
+}
+
+/* tablo kodları */
+.dokuman-tablosu {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.dokuman-tablosu th,
+.dokuman-tablosu td {
+  border: 1px solid #e0e0e0;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.dokuman-tablosu th {
+  background-color: #922237;
+  color: white;
+  font-weight: bold;
+}
+
+.dokuman-tablosu tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.dokuman-tablosu tr:hover {
+  background-color: #f1f1f1;
+}
+
+.indir-butonu {
+  display: inline-block;
+  background-color: #922237;
+  color: white;
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 12px;
+  transition: background-color 0.3s;
+}
+
+.indir-butonu:hover {
+  background-color: #6b1828;
+}

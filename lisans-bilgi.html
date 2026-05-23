@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fırat Üniversitesi | Lisans Genel Bilgi</title>
+    <link rel="stylesheet" href="design.css">
+    <link rel="stylesheet" href="hakkimizda.css"> 
+</head>
+<body>
+
+  <div id="header"></div>
+
+  <div class="sayfa-kapsayici">
+    <div class="sayfa-baslik">
+      <h1>Lisans Eğitimine Genel Bakış</h1>
+    </div>
+    
+    <div class="sayfa-icerik">
+      
+      <div class="icerik-bolumu">
+        <h3>Bölümümüzün Misyonu</h3>
+        <p>Yazılım Mühendisliği Bölümü, Türkiye'nin ihtiyacı olan geniş kapsamlı yazılımların ülke içinde en güvenilir biçimde yapılabilmesi, giderek kritik hâle gelen metro, havaalanı yönetimi, nükleer reaktör yönetimi, savunma ve benzeri alanlarda kullanılacak yazılımların sıfır hataya yakın tekniklerle ülkemizde geliştirilebilmesi misyonu doğrultusunda çalışacak yazılımcılar yetiştirmeyi amaçlamaktadır. Ayrıca farklı disiplinlerin bilgisayar yazılımına dayalı problemlerin çözümünde gerekli veri modelleri ve veri yapılarının ortaya çıkarılması da temel amaçlarımız arasındadır.</p>
+      </div>
+
+      <div class="icerik-bolumu">
+        <h3>Programın Amacı</h3>
+        <p>Yazılım Mühendisliği Programı'nın temel amacı;</p>
+        <ul>
+          <li>Modern yazılım geliştirme süreçlerine, araçlarına ve program dillerine hâkim,</li>
+          <li>Bağımsız ya da takım halinde yazılım geliştirebilen,</li>
+          <li>İnsan-bilgisayar etkileşimi ve yazılım-donanım arayüzü hakkında bilgili,</li>
+          <li>Endüstrideki problemleri analiz edip, yazılımsal çözümler üretebilen yazılım mühendisleri yetiştirmektir.</li>
+        </ul>
+      </div>
+
+      <div class="icerik-bolumu">
+        <h3>Kazanılan Yetenekler</h3>
+        <p>Bölümümüzden mezun olan öğrencilerin aşağıdaki yetenekleri kazanması amaçlanmaktadır:</p>
+        <ul>
+          <li>Kullanıcı ihtiyaçlarını analiz ederek uygun çözümler üretebilmek.</li>
+          <li>Zaman, maliyet ve kullanılabilirlik gibi noktalarda kullanıcıyla uzlaşma sağlayabilmek.</li>
+          <li>Mühendislik yaklaşımlarını kullanırken etik, sosyal, yasal ve ekonomik ilgileri bütünleştirecek uygun tasarımlar yapabilmek.</li>
+          <li>Yazılım tasarımı, geliştirilmesi ve doğrulanması için temel sağlayan teorileri, modelleri ve teknikleri uygulayabilmek.</li>
+          <li>Yazılım geliştirme ortamında etkin çalışmak, liderlik yapabilmek ve proje yönetimi becerisine sahip olmak.</li>
+        </ul>
+      </div>
+
+      <div class="icerik-bolumu">
+        <h3>Sektörel İhtiyaç ve İstihdam</h3>
+        <p>Bilginin işlenme hızını artıran yazılım, diğer bilim dalları ve teknolojilerin ilerlemesine de büyük katkı sağlamaktadır. Türkiye'de bilgi teknolojileri alanında 75.000'in üzerinde yetişmiş elemana gereksinim duyulmaktadır. Yazılım Mühendisliği programımız;</p>
+        <ul>
+          <li>Bilişim ve otomasyon teknolojisi içeren her türlü cihaz ve sistemin yazılım, geliştirme, kurulum ve bakım faaliyetlerinde bulunacak mühendisleri yetiştirmeyi,</li>
+          <li>Ülkemizdeki sanayi ve teknoloji sektörünün bilgisayarla kontrol edilen sistemlere yönelik hızla artan talebini karşılamayı,</li>
+          <li>Bilişim teknolojisinin ülkemize getirilmesi amacıyla yurt dışına aktarılan parasal kaynakların önüne geçmeyi hedeflemektedir.</li>
+        </ul>
+        <p><br>Ayrıca Türkiye genelinde Teknoloji Geliştirme Bölgeleri'nde (TEKNOKENT) faaliyet gösteren firmaların %70-80'inin bilişim sektöründe olması, öğrencilerimiz için önemli bir staj, Ar-Ge ve istihdam avantajı yaratmaktadır.</p>
+      </div>
+
+    </div>
+  </div>
+
+<div id="footer"></div>
+
+  <script>
+    // Tüm Header'ı (Top-bar + Navbar) yükle
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('header').innerHTML = data;
+      })
+      .catch(error => console.error('Header yüklenirken hata oluştu:', error));
+
+    // Footer'ı yükle
+    fetch('footer.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('footer').innerHTML = data;
+      })
+      .catch(error => console.error('Footer yüklenirken hata oluştu:', error));
+  </script>
+</body>
+</html>
